@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "XAaAOsukvJQ=",
+  "success": true,
+  "projectFilePath": "D:\\C# Homework Gamedev\\homework31\\homework31\\homework31.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Skiwandos Skiwyan\\.nuget\\packages\\spectre.console\\0.55.2\\spectre.console.0.55.2.nupkg.sha512",
+    "C:\\Users\\Skiwandos Skiwyan\\.nuget\\packages\\spectre.console.ansi\\0.55.2\\spectre.console.ansi.0.55.2.nupkg.sha512"
+  ],
+  "logs": []
+}

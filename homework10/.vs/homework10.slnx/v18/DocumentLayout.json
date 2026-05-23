@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C# Homework Gamedev\\homework10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7529296E-088A-4AEB-9681-3AE8FF41599A}|homework10\\homework10.csproj|d:\\c# homework gamedev\\homework10\\homework10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7529296E-088A-4AEB-9681-3AE8FF41599A}|homework10\\homework10.csproj|solutionrelative:homework10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7529296E-088A-4AEB-9681-3AE8FF41599A}|homework10\\homework10.csproj|D:\\C# Homework Gamedev\\homework10\\homework10\\bullsncowsfunc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7529296E-088A-4AEB-9681-3AE8FF41599A}|homework10\\homework10.csproj|solutionrelative:homework10\\bullsncowsfunc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BullsNCowsFunc.cs",
+              "DocumentMoniker": "D:\\C# Homework Gamedev\\homework10\\homework10\\BullsNCowsFunc.cs",
+              "RelativeDocumentMoniker": "homework10\\BullsNCowsFunc.cs",
+              "ToolTip": "D:\\C# Homework Gamedev\\homework10\\homework10\\BullsNCowsFunc.cs",
+              "RelativeToolTip": "homework10\\BullsNCowsFunc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T22:10:53.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C# Homework Gamedev\\homework10\\homework10\\Program.cs",
+              "RelativeDocumentMoniker": "homework10\\Program.cs",
+              "ToolTip": "D:\\C# Homework Gamedev\\homework10\\homework10\\Program.cs",
+              "RelativeToolTip": "homework10\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T19:17:07.063Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
